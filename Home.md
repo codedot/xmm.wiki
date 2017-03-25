@@ -7,13 +7,13 @@ split between three types of assets: business, land and cash. Our
 modification of the Talmudic advice is to split the money into several
 virtual currencies while keeping the amounts of each currency such that
 the values of each asset are being kept equal at the current exchange rate.
-The Ripple network offers a reasonably cheap and convenient platform to
+The Ripple Network offers a reasonably cheap and convenient platform to
 automate such strategy, which is what this project brings about.
 
 The CLI is the recommended way of using XMM. The underlying API was
 developed to support our command line client by providing a
-higher-level interface to the [ripple-lib][4] after it had become apparent
-that the latter was not suitable for developing a Ripple network
+higher-level interface to [RippleAPI][4] after it had become apparent
+that the latter was not suitable for developing a Ripple Network
 client running for a prolonged time.
 
 The CLI operates on specific assets kept in Ripple wallets. Users configure
