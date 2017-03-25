@@ -26,7 +26,7 @@ configuration file is described elsewhere in this document.
 
 TODO:
 * dedicated Ripple wallet `rippleADDRESS` with positive balances equal to each other with respect to the current exchange rates;
-* depending on the value of `--delta`, the `hedge` command creates orders for each pair `A/B` listed in `--hedge`, calculated offers being `balanceA * delta / (1 + delta)` for `balanceB * delta / (1 - delta)`;
+* depending on the value of `--delta`, the `hedge` command creates orders for each pair `A/B` listed in `--hedge`, offering a taker to exchange `balanceA * delta / (1 - delta)` to `balanceB * delta / (1 + delta)`;
 * once such an order has been executed, resulting `balanceA` and `balanceB` become equal with respect to the exchange rate of that order;
 * the statistics page available at `https://codedot.github.io/xmm/?rippleADDRESS=YYYY-MM-DD` assumes that `rippleADDRESS` has a negative balance for its self-issued currency which will be treated as number of shares and whose proper value is calculated as geometric mean of positive assets divided by the number of shares;
 * for each order executed, corresponding growth is estimated in basis points (1% = 100 bp).
