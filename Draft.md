@@ -32,7 +32,7 @@ TODO:
 
 TODO:
 * matryoshka arguments;
-* `--hedge` configurations `["XRP/USD", "USD/BTC", "BTC/XRP"]`, ``["XRP/USD/BTC/XRP"]`, `["XRP,BTC,USD"]`, `["*"]` are equivalent if the `rippleADDRESS` wallet has non-negative balances for `XRP`, `USD`, and `BTC`.
+* `--hedge` configurations `["XRP/USD", "USD/BTC", "BTC/XRP"]`, `["XRP/USD/BTC/XRP"]`, `["XRP,BTC,USD"]`, `["*"]` are equivalent if the `rippleADDRESS` wallet has non-negative balances for `XRP`, `USD`, and `BTC`.
 
 # CLI
 
