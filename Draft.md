@@ -24,11 +24,15 @@ configuration file is described elsewhere in this document.
 
 # Setup
 
-TODO
+TODO:
+* dedicated Ripple wallet `rippleADDRESS` with positive balances equal to each other with respect to the current exchange rates;
+* the statistics page available at `https://codedot.github.io/xmm/?rippleADDRESS=YYYY-MM-DD` assumes that `rippleADDRESS` has a negative balance for its self-issued currency which will be treated as number of shares and whose proper value is calculated as geometric mean of positive assets divided by the number of shares.
 
 # Examples
 
-TODO
+TODO:
+* matryoshka arguments;
+* `--hedge` configurations `["XRP/USD", "USD/BTC", "BTC/XRP"]`, ``["XRP/USD/BTC/XRP"]`, `["XRP,BTC,USD"]`, `["*"]` are equivalent if the `rippleADDRESS` wallet has non-negative balances for `XRP`, `USD`, and `BTC`.
 
 # CLI
 
