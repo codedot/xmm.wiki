@@ -28,6 +28,8 @@ One begins using XMM by setting up a dedicated Ripple wallet. This wallet needs 
 
 For example, suppose that XMM will be trading three currencies: USD, EUR and BTC. At the moment of setup, 1 BTC trades for 1000 USD and 1 USD trades for 1 EUR. The total amount of funds in the wallet is worth, say, 600 USD (or 600 EUR or 600 mBTC). In such a case the funds are divided into 200 USD, 200 EUR and 200 mBTC.
 
+XMM trading bot executes in an infinite loop. For example, it can be launched...
+
 TODO:
 * dedicated Ripple wallet `rippleADDRESS` with positive balances equal to each other with respect to the current exchange rates;
 * list aliases for Ripple addresses `--wallets` and aliases for currencies in `--assets`;
@@ -103,7 +105,7 @@ already connected to a server and after a ledger has been closed.
 
 # License
 
-Copyright (c) 2015 Anton Salikhmetov
+Copyright (c) 2015-2017 Anton Salikhmetov
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
