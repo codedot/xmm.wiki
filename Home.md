@@ -1,6 +1,6 @@
 This project encapsulates [RippleAPI][2], providing both CLI and API,
 and implements an automated multi-currency market maker for
-[the Ripple network][1] using the Talmud strategy.
+[the Ripple network][1] using the Talmud investment strategy.
 
 # Overview
 
