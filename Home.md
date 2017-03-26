@@ -24,6 +24,8 @@ configuration file is described elsewhere in this document.
 
 # Setup
 
+One begins using XMM by setting up a dedicated Ripple wallet. This wallet needs to be topped up with the desired currencies in such a manner that the values for each currency amount are equal with respect to the current exchange rate. 
+
 TODO:
 * dedicated Ripple wallet `rippleADDRESS` with positive balances equal to each other with respect to the current exchange rates;
 * list aliases for Ripple addresses `--wallets` and aliases for currencies in `--assets`;
