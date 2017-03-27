@@ -28,7 +28,17 @@ One begins using XMM by setting up a dedicated Ripple wallet. This wallet needs 
 
 For example, suppose that XMM will be trading three currencies: USD, EUR and BTC. At the moment of setup, 1 BTC trades for 1000 USD and 1 USD trades for 1 EUR. The total amount of funds in the wallet is worth, say, 600 USD (or 600 EUR or 600 mBTC). In such a case the funds are divided into 200 USD, 200 EUR and 200 mBTC.
 
-XMM trading bot executes in an infinite loop. Normally, it is launched in command line as `while true; do xmm ledger N; xmm hedge rippleADDRESS; done`. At each iteration, the trading bot makes sure that order pairs exist for selected pairs of currencies according to the following rules:
+XMM trading bot executes in an infinite loop. Normally, it is launched in command line as `while true; do xmm ledger N; xmm hedge rippleADDRESS; done`. At each iteration, the trading bot makes sure that order pairs exist for selected (more on currency pair selection later in this document) pairs of currencies according to the following rules:
+
+```
+buy balanceA * delta / (1 - delta)
+for balanceB * delta / (1 + delta)
+
+and
+
+buy balanceB * delta / (1 - delta)
+for balanceA * delta / (1 + delta)
+```
 
 TODO:
 * dedicated Ripple wallet `rippleADDRESS` with positive balances equal to each other with respect to the current exchange rates;
