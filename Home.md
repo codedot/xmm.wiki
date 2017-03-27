@@ -35,9 +35,9 @@ XMM trading bot executes in an infinite loop. Normally, it is launched in comman
 ```
 buy balanceA * delta / (1 - delta)
 for balanceB * delta / (1 + delta)
-
+```
 and
-
+```
 buy balanceB * delta / (1 - delta)
 for balanceA * delta / (1 + delta)
 ```
