@@ -46,7 +46,7 @@ for balanceA * delta / (1 + delta)
 
 Once either of such orders is executed, the balances for currencies A and B become equal in value at the exchange rate at which the order was executed.
 
-One can follow the XMM trading bot operation using the Statistics page available at `https://codedot.github.io/xmm/?rippleADDRESS=YYYY-MM-DD`. In the latter URL, YYYY-MM-DD needs to be replaced with the date of the earliest transaction desired to be seen on the Statistics page.
+One can follow the XMM trading bot operation using the Statistics page available at `https://codedot.github.io/xmm/?rippleADDRESS=YYYY-MM-DD`. In the latter URL, `YYYY-MM-DD` needs to be replaced with the date against which annual interest rate and total growth are desired to be calculated.
 
 TODO:
 * dedicated Ripple wallet `rippleADDRESS` with positive balances equal to each other with respect to the current exchange rates;
