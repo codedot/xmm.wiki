@@ -42,6 +42,8 @@ buy balanceB * delta / (1 - delta)
 for balanceA * delta / (1 + delta)
 ```
 
+Once either of such orders is executed, the balances for currencies A and B become equal in value at the current exchange rate.
+
 One can follow the XMM trading bot operation using the Statistics page available at `https://codedot.github.io/xmm/?rippleADDRESS=YYYY-MM-DD`. In the latter URL, YYYY-MM-DD needs to be replaced with the date of the earliest transaction desired to be seen on the Statistics page.
 
 TODO:
