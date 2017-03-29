@@ -45,7 +45,10 @@ for balanceA * delta / (1 + delta)
 ```
 
 Once either of such orders is executed, the balances for currencies A and B become equal in value at the exchange rate at which the order was executed.
-Note that asset growth is measured in basis points points (1% = 100 bp). As for the integral characteristic of the wealth associated with the Ripple wallet, the geometric mean of saldos for all currencies traded is being used. TODO: give the formula here.
+Note that asset growth is measured in basis points (1% = 100 bp). As for the integral characteristic of the wealth associated with the Ripple wallet, the geometric mean of saldos for all currencies traded is being used:
+```
+(balanceA1 * ... * balanceAn) ^ (1 / number_of_assets) / number_of_shares
+```
 
 One can follow the XMM trading bot operation using the Statistics page available at `https://codedot.github.io/xmm/?rippleADDRESS=YYYY-MM-DD`. In the latter URL, `YYYY-MM-DD` needs to be replaced with the date against which annual interest rate and total growth are desired to be calculated.
 
