@@ -45,7 +45,7 @@ for balanceA * delta / (1 + delta)
 ```
 
 Once either of such orders is executed, the balances for currencies A and B become equal in value at the exchange rate at which the order was executed.
-Note that asset growth is measured in basis points (1% = 100 bp). As for the integral characteristic of the wealth associated with the Ripple wallet, the geometric mean of saldos for all currencies traded is being used:
+Note that asset growth is measured in basis points (1% = 100 bp). As for the integral characteristic of the wealth associated with the Ripple wallet, the geometric mean of saldos for all currencies with positive balance is being used:
 ```
 (balanceA1 * ... * balanceAn) ^ (1 / number_of_assets) / number_of_shares
 ```
