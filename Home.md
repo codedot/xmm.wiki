@@ -53,14 +53,10 @@ Note that asset growth is measured in basis points (1% = 100 bp). As for the int
 One can follow the XMM trading bot operation using the Statistics page available at `https://codedot.github.io/xmm/?rippleADDRESS=YYYY-MM-DD`. In the latter URL, `YYYY-MM-DD` needs to be replaced with the date against which annual interest rate and total growth are desired to be calculated.
 
 TODO:
-* dedicated Ripple wallet `rippleADDRESS` with positive balances equal to each other with respect to the current exchange rates;
+* only positive balances;
 * list aliases for Ripple addresses `--wallets` and aliases for currencies in `--assets`;
 * configure `--offset` to a number `N` of ledgers to close until a transaction either succeeds or fails for good;
-* depending on the value of `--delta`, the `hedge` command creates orders for each pair `A/B` listed in `--hedge`, offering a taker to exchange `balanceA * delta / (1 - delta)` to `balanceB * delta / (1 + delta)`;
-* once such an order has been executed, resulting `balanceA` and `balanceB` become equal with respect to the exchange rate of that order;
-* main loop can be constructed in command line as `while true; do xmm ledger N; xmm hedge rippleADDRESS; done`;
-* the statistics page available at `https://codedot.github.io/xmm/?rippleADDRESS=YYYY-MM-DD` assumes that `rippleADDRESS` has a negative balance for its self-issued currency which will be treated as number of shares and whose proper value is calculated as geometric mean of positive assets divided by the number of shares;
-* for each order executed, corresponding growth is estimated in basis points (1% = 100 bp).
+* `--delta` and `--hedge` options.
 
 # Examples
 
