@@ -32,7 +32,7 @@ In what follows we denote the Ripple address of the dedicated wallet by `rippleA
 
 # Operation
 
-XMM trading bot executes in an infinite loop. Normally, it is launched in command line as `while true; do xmm ledger N; xmm hedge rippleADDRESS; done`. At each iteration, the trading bot makes sure that order pairs exist for selected (more on currency pair selection later in this document) pairs of currencies according to the following rules:
+XMM trading bot executes in an infinite loop. Normally, it is launched in command line as `while true; do xmm ledger; xmm hedge rippleADDRESS; done`. At each iteration, the trading bot makes sure that order pairs exist for selected (more on currency pair selection later in this document) pairs of currencies according to the following rules:
 
 ```
 buy balanceA * delta / (1 - delta)
@@ -53,9 +53,8 @@ Note that asset growth is measured in basis points (1% = 100 bp). As for the int
 One can follow the XMM trading bot operation using the Statistics page available at `https://codedot.github.io/xmm/?rippleADDRESS=YYYY-MM-DD`. In the latter URL, `YYYY-MM-DD` needs to be replaced with the date against which annual interest rate and total growth are desired to be calculated.
 
 TODO:
-* only positive balances;
+* only positive balances traded, negative balances are assumed to be number of shares;
 * list aliases for Ripple addresses `--wallets` and aliases for currencies in `--assets`;
-* configure `--offset` to a number `N` of ledgers to close until a transaction either succeeds or fails for good;
 * `--delta` and `--hedge` options.
 
 # Examples
@@ -94,7 +93,7 @@ Options:
   --hedge        List of pairs to trade                  [default: []]
   --ledger, -l   Historical ledger version                    [number]
   --maxfee, -m   Maximum fee to pay                 [default: 0.00001]
-  --offset, -o   Offset from the current legder           [default: 3]
+  --offset, -o   Offset from the current legder           [default: 2]
   --server, -s   WebSocket server     [default: "wss://s1.ripple.com"]
   --timeout, -t  Timeout in seconds for requests         [default: 10]
   --wallets      Dictionary of wallets                   [default: {}]
