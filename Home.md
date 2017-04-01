@@ -30,7 +30,7 @@ For example, suppose that XMM will be trading three currencies: USD, EUR and BTC
 
 In what follows we denote the Ripple address of the dedicated wallet by `rippleADDRESS`.
 
-XMM issues its own virtual currency. In our installation this currency goes by the symbol XMM. The balance for the XMM part in the trading bot's Ripple wallet is always negative. It is convenient to think that the bot owes money to the investor, and this debt is denoted in the units of XMM. Simultaneously, investors hold XMMs, which can be traded in just the same manner as any other currency - for instance, if and when investors want to withdraw wealth from the trading bit wallet, they sell their XMM funds for whichever other currency they might need at that moment.
+XMM issues its own virtual currency. In our installation this currency goes by the symbol XMM. The balance for the XMM part in the trading bot's Ripple wallet is always negative. It is convenient to think that the bot owes money to the investor, and this debt is denoted in the units of XMM. Simultaneously, investors hold XMMs; the total amount of XMMs held by investors is equal in the absolute value to the negative balance of the XMM currency in the Ripple wallet of the trading bot.
 
 TODO: example
 
@@ -53,6 +53,8 @@ Note that asset growth is measured in basis points (1% = 100 bp). As for the int
 ```
 (balanceA1 * ... * balanceAn) ^ (1 / number_of_assets) / number_of_shares
 ```
+
+can be traded in just the same manner as any other currency - for instance, if and when investors want to withdraw wealth from the trading bit wallet, they sell their XMM funds for whichever other currency they might need at that moment. TODO
 
 One can follow the XMM trading bot operation using the Statistics page available at `https://codedot.github.io/xmm/?rippleADDRESS=YYYY-MM-DD`. In the latter URL, `YYYY-MM-DD` needs to be replaced with the date against which annual interest rate and total growth are desired to be calculated.
 
