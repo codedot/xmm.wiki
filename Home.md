@@ -54,7 +54,7 @@ Note that asset growth is measured in basis points (1% = 100 bp). As for the int
 (balanceA1 * ... * balanceAn) ^ (1 / number_of_assets) / number_of_shares
 ```
 
-can be traded in just the same manner as any other currency - for instance, if and when investors want to withdraw wealth from the trading bit wallet, they sell their XMM funds for whichever other currency they might need at that moment. TODO
+The XMM currency held by the investors can at any time be traded in just the same manner as any other currency - for instance, if and when investors want to withdraw wealth from the trading bot wallet, they sell their XMM funds for whichever other currency they might wish at that moment. Then, the negative XMM balance in the trading bot's wallet would go down in absolute value. XMM trading works just as well the other way around: an investor wishing to invest more buys XMM units issued by the trading bot; thereby, the absolute value of the XMM balance in the trading bot's wallet would increase.
 
 One can follow the XMM trading bot operation using the Statistics page available at `https://codedot.github.io/xmm/?rippleADDRESS=YYYY-MM-DD`. In the latter URL, `YYYY-MM-DD` needs to be replaced with the date against which annual interest rate and total growth are desired to be calculated.
 
