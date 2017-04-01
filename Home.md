@@ -32,7 +32,7 @@ In what follows we denote the Ripple address of the dedicated wallet by `rippleA
 
 XMM issues its own virtual currency. In our installation this currency goes by the symbol XMM. The balance for the XMM part in the trading bot's Ripple wallet is always negative. It is convenient to think that the bot owes money to the investor, and this debt is denoted in the units of XMM. Simultaneously, investors hold XMMs; the total amount of XMMs held by investors is equal in the absolute value to the negative balance of the XMM currency in the Ripple wallet of the trading bot. It is easy to see that the algebraic sum of all XMM units always remains zero. This means that investors can exchange all of their XMM units to other currencies.
 
-TODO: examples
+TODO: example
 
 # Operation
 
@@ -53,6 +53,8 @@ Note that asset growth is measured in basis points (1% = 100 bp). As for the int
 ```
 (balanceA1 * ... * balanceAn) ^ (1 / number_of_assets) / number_of_shares
 ```
+
+TODO: XMM exchange rate wrt other currencies.
 
 The XMM currency held by the investors can at any time be traded in just the same manner as any other currency - for instance, if and when investors want to withdraw wealth from the trading bot wallet, they sell their XMM funds for whichever other currency they might wish at that moment. Then, the negative XMM balance in the trading bot's wallet would go down in absolute value. XMM trading works just as well the other way around: an investor wishing to invest more buys XMM units issued by the trading bot; thereby, the absolute value of the XMM balance in the trading bot's wallet would increase. Of course, and this is an important thing to understand, nobody is guaranteed to get the initial investment, denoted in whatever currency their XMMs were bought for, back. Therefore, due diligence includes full understanding of this paragraph.
 
