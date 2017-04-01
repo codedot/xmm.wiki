@@ -30,6 +30,8 @@ For example, suppose that XMM will be trading three currencies: USD, EUR and BTC
 
 In what follows we denote the Ripple address of the dedicated wallet by `rippleADDRESS`.
 
+XMM issues its own virtual currency. We denote this currency with the symbol XMM. The balance for the XMM part in the Ripple wallet is always negative. It is convenient to think that the bot owes money to the investor.
+
 # Operation
 
 XMM trading bot executes in an infinite loop. Normally, it is launched in command line as `while true; do xmm ledger; xmm hedge rippleADDRESS; done`. At each iteration, the trading bot makes sure that order pairs exist for selected (more on currency pair selection later in this document) pairs of currencies according to the following rules:
