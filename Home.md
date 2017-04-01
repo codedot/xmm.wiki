@@ -30,7 +30,7 @@ For example, suppose that XMM will be trading three currencies: USD, EUR and BTC
 
 In what follows we denote the Ripple address of the dedicated wallet by `rippleADDRESS`.
 
-XMM issues its own virtual currency. In our installation this currency goes by the symbol XMM. The balance for the XMM part in the trading bot's Ripple wallet is always negative. It is convenient to think that the bot owes money to the investor, and this debt is denoted in the units of XMM. Simultaneously, investors hold XMMs; the total amount of XMMs held by investors is equal in the absolute value to the negative balance of the XMM currency in the Ripple wallet of the trading bot. It is easy to see that the algebraic sum of all XMM units always remains zero. This means that investors can exchange all of their XMM units to other currencies.
+XMM issues its own virtual currency. In our installation this currency goes by the symbol XMM. The balance for the XMM part in the trading bot's Ripple wallet is always negative. It is convenient to think that the bot owes money to the investor, and this debt is denoted in the units of XMM. Simultaneously, investors hold XMMs; the total amount of XMMs held by investors is equal in the absolute value to the negative balance of the XMM currency in the Ripple wallet of the trading bot, that is, the algebraic sum of all XMM units always remains zero. This means that investors can exchange all of their XMM units to other currencies.
 
 TODO: example
 
