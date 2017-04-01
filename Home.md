@@ -15,7 +15,7 @@ automate such strategy, which is what this project brings about.
 The CLI is the recommended way of using XMM. The underlying API was
 developed to support our command line client by providing a
 higher-level interface to [RippleAPI][2] after it had become apparent
-that the latter was not suitable for developing a Ripple Network
+that the latter was not convenient for developing a Ripple Network
 client running for a prolonged time.
 
 The CLI operates on specific assets kept in Ripple wallets. Users configure
