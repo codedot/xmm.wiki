@@ -30,7 +30,7 @@ TODO: example
 
 # Operation
 
-XMM trading bot executes in an infinite loop. Normally, it is launched in command line as `while date; do xmm hedge rippleADDRESS -n 2 -o 2 -y 2>&1; done | tee -a rippleADDRESS.log`. At each iteration, the trading bot makes sure that order pairs exist for selected (more on currency pair selection later in this document) pairs of currencies according to the following rules:
+XMM trading bot executes in an infinite loop. Normally, it is launched in command line as `while date; do xmm hedge rippleADDRESS -n 3 -y 2>&1; done | tee -a rippleADDRESS.log`. At each iteration, the trading bot makes sure that order pairs exist for selected (more on currency pair selection later in this document) pairs of currencies according to the following rules:
 
 ```
 buy balanceA * delta / (1 - delta)
