@@ -1,3 +1,5 @@
+TODO: adapt explanations from [issue #2](https://github.com/codedot/xmm/issues/2)
+
 The canonical Talmud investing strategy dictates that the funds are
 split between three types of assets: business, land and cash. Our
 modification of the Talmudic advice is to split the money into several
