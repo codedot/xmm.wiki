@@ -16,5 +16,12 @@ The CLI operates on specific assets kept in Ripple wallets. Users configure
 these parameters using a JSON configuration file. The syntax of the
 configuration file is described elsewhere in this document.
 
+* * *
+
+Contents:
+1. [[Setup]]
+2. [[Operation]]
+3. [[Examples]]
+
 TODO:
 * adapt explanations from [issue #2](https://github.com/codedot/xmm/issues/2)
