@@ -1,1 +1,3 @@
-TODO
+TODO:
+* matryoshka arguments for a wallet `rHb9CJAWyB4rj91VRWn96DkukG4bwdtyTh`, an asset in that wallet `XRP@rHb9CJAWyB4rj91VRWn96DkukG4bwdtyTh`, a value of that asset `XRP:123.45@rHb9CJAWyB4rj91VRWn96DkukG4bwdtyTh`, and an offer of a value for another value `XRP:100/USD.rvYAfWj5gh67oV6fW32ZzP3Aw4Eubs59B:0.5~0@rHb9CJAWyB4rj91VRWn96DkukG4bwdtyTh`;
+* `--hedge` configurations `["XRP/USD", "USD/BTC", "BTC/XRP"]`, `["XRP/USD/BTC/XRP"]`, `["XRP,BTC,USD"]`, `["XRP/*", "BTC/*"]`, `["*/*"]`, and `["*"]` are equivalent if the `rippleADDRESS` wallet has non-negative balances for `XRP`, `USD`, and `BTC`.
